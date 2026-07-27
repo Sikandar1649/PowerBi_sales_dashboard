@@ -1,0 +1,201 @@
+Patient ID,Name,Gender,Age,Admission Date,Discharge Date,Length of Stay,Disease,Department,Doctor Name,Treatment Cost,Status
+P1001,Maham,Male,18,2025-09-11,2025-09-14,3,COVID-19,Infectious Diseases,Dr. Malik,66143,Referred
+P1002,Hamza,Male,70,2025-05-07,2025-05-20,13,Diabetes,Endocrinology,Dr. Malik,40371,Admitted
+P1003,Iqra,Female,15,2025-04-10,2025-04-16,6,Migraine,Neurology,Dr. Malik,99382,Referred
+P1004,Hina,Male,25,2025-08-06,2025-08-14,8,Pneumonia,Pulmonology,Dr. Khan,20418,Admitted
+P1005,Sara,Female,87,2025-11-09,2025-11-21,12,COVID-19,Infectious Diseases,Dr. Hussain,100572,Referred
+P1006,Ali,Female,19,2025-12-07,2025-12-21,14,Appendicitis,Surgery,Dr. Hussain,12392,Admitted
+P1007,Hassan,Female,72,2025-05-25,2025-06-03,9,Pneumonia,Pulmonology,Dr. Hussain,58044,Referred
+P1008,Hamza,Female,40,2025-09-02,2025-09-11,9,Asthma,Pulmonology,Dr. Khan,115163,Referred
+P1009,Imran,Male,81,2025-08-31,2025-09-01,1,COVID-19,Infectious Diseases,Dr. Khan,124395,Admitted
+P1010,Sara,Male,59,2025-03-18,2025-03-31,13,Gastritis,Gastroenterology,Dr. Ahmed,22071,Discharged
+P1011,Kashif,Female,77,2025-02-28,2025-03-05,5,Pneumonia,Pulmonology,Dr. Ali,60988,Admitted
+P1012,Maham,Male,4,2025-08-29,2025-09-01,3,Gastritis,Gastroenterology,Dr. Hussain,117448,Discharged
+P1013,Sara,Female,86,2025-02-26,2025-03-06,8,Diabetes,Endocrinology,Dr. Hussain,8319,Referred
+P1014,Ali,Male,21,2025-01-04,2025-01-05,1,Asthma,Pulmonology,Dr. Hussain,37174,Admitted
+P1015,Zainab,Female,69,2025-07-20,2025-07-31,11,Fracture,Orthopedics,Dr. Ahmed,37865,Admitted
+P1016,Hassan,Female,45,2025-06-11,2025-06-16,5,Appendicitis,Surgery,Dr. Ahmed,89539,Referred
+P1017,Zainab,Male,35,2025-11-22,2025-11-23,1,Asthma,Pulmonology,Dr. Khan,136308,Admitted
+P1018,Sara,Male,5,2025-01-26,2025-02-08,13,Appendicitis,Surgery,Dr. Fatima,46916,Discharged
+P1019,Saad,Male,44,2025-07-11,2025-07-16,5,Migraine,Neurology,Dr. Ahmed,125202,Admitted
+P1020,Maham,Male,47,2025-01-12,2025-01-17,5,Asthma,Pulmonology,Dr. Ali,14787,Referred
+P1021,Usman,Male,48,2025-09-18,2025-10-02,14,COVID-19,Infectious Diseases,Dr. Fatima,125224,Referred
+P1022,Saad,Male,60,2025-07-14,2025-07-27,13,Kidney Stone,Urology,Dr. Ali,78037,Discharged
+P1023,Ali,Male,44,2025-05-08,2025-05-20,12,Gastritis,Gastroenterology,Dr. Malik,127881,Admitted
+P1024,Hassan,Female,28,2025-01-10,2025-01-16,6,Pneumonia,Pulmonology,Dr. Khan,21870,Referred
+P1025,Omar,Female,76,2025-09-27,2025-09-28,1,Asthma,Pulmonology,Dr. Fatima,106135,Referred
+P1026,Maryam,Female,62,2025-10-04,2025-10-19,15,Migraine,Neurology,Dr. Hussain,92822,Admitted
+P1027,Maham,Male,65,2025-04-11,2025-04-13,2,Gastritis,Gastroenterology,Dr. Khan,79831,Referred
+P1028,Saad,Female,71,2025-07-21,2025-08-03,13,Fracture,Orthopedics,Dr. Fatima,82141,Discharged
+P1029,Noor,Male,88,2025-06-25,2025-07-02,7,Hypertension,Cardiology,Dr. Ahmed,117774,Referred
+P1030,Maryam,Male,47,2025-11-22,2025-12-03,11,Diabetes,Endocrinology,Dr. Malik,112938,Discharged
+P1031,Saad,Male,63,2025-02-11,2025-02-18,7,COVID-19,Infectious Diseases,Dr. Fatima,87473,Referred
+P1032,Iqra,Male,57,2025-06-27,2025-06-29,2,Migraine,Neurology,Dr. Ahmed,130128,Referred
+P1033,Maham,Male,80,2025-02-07,2025-02-22,15,Diabetes,Endocrinology,Dr. Malik,105471,Referred
+P1034,Kashif,Female,63,2025-12-27,2026-01-06,10,Gastritis,Gastroenterology,Dr. Khan,67242,Admitted
+P1035,Saad,Male,66,2025-08-14,2025-08-27,13,Diabetes,Endocrinology,Dr. Ahmed,147999,Admitted
+P1036,Maryam,Male,83,2025-08-14,2025-08-19,5,Pneumonia,Pulmonology,Dr. Malik,147486,Discharged
+P1037,Laiba,Female,35,2025-07-13,2025-07-17,4,Diabetes,Endocrinology,Dr. Hussain,67426,Referred
+P1038,Ali,Female,28,2025-07-06,2025-07-10,4,Fracture,Orthopedics,Dr. Ahmed,146984,Referred
+P1039,Bilal,Female,62,2025-08-30,2025-09-13,14,Asthma,Pulmonology,Dr. Ahmed,85707,Discharged
+P1040,Ahmed,Male,49,2025-06-17,2025-06-20,3,Asthma,Pulmonology,Dr. Ali,119172,Admitted
+P1041,Ali,Male,54,2025-06-06,2025-06-10,4,Fracture,Orthopedics,Dr. Fatima,111233,Discharged
+P1042,Hina,Male,20,2025-10-31,2025-11-15,15,Hypertension,Cardiology,Dr. Malik,34412,Referred
+P1043,Omar,Female,4,2025-09-19,2025-09-28,9,COVID-19,Infectious Diseases,Dr. Hussain,84371,Referred
+P1044,Hassan,Male,72,2025-08-26,2025-09-10,15,Kidney Stone,Urology,Dr. Hussain,53894,Admitted
+P1045,Ahmed,Male,12,2025-11-27,2025-12-06,9,Fracture,Orthopedics,Dr. Fatima,30936,Discharged
+P1046,Kashif,Female,80,2025-11-08,2025-11-14,6,Gastritis,Gastroenterology,Dr. Fatima,22471,Discharged
+P1047,Laiba,Male,32,2025-02-17,2025-02-27,10,Fracture,Orthopedics,Dr. Hussain,45427,Referred
+P1048,Sara,Male,57,2025-10-31,2025-11-02,2,COVID-19,Infectious Diseases,Dr. Malik,130590,Admitted
+P1049,Maham,Female,10,2025-08-04,2025-08-13,9,Kidney Stone,Urology,Dr. Ali,66514,Discharged
+P1050,Ali,Female,35,2025-02-03,2025-02-09,6,Migraine,Neurology,Dr. Khan,95318,Referred
+P1051,Laiba,Female,79,2025-06-17,2025-07-01,14,Kidney Stone,Urology,Dr. Ali,33007,Discharged
+P1052,Ali,Male,42,2025-09-29,2025-10-04,5,Gastritis,Gastroenterology,Dr. Fatima,16380,Admitted
+P1053,Ayesha,Female,39,2025-11-24,2025-12-04,10,Fracture,Orthopedics,Dr. Fatima,79601,Discharged
+P1054,Imran,Female,82,2025-07-03,2025-07-05,2,Kidney Stone,Urology,Dr. Malik,76185,Admitted
+P1055,Sara,Female,85,2025-02-03,2025-02-18,15,Fracture,Orthopedics,Dr. Malik,65271,Admitted
+P1056,Maryam,Male,56,2025-05-25,2025-06-03,9,COVID-19,Infectious Diseases,Dr. Ali,139727,Discharged
+P1057,Maryam,Female,78,2025-09-11,2025-09-12,1,Diabetes,Endocrinology,Dr. Fatima,121997,Admitted
+P1058,Ahmed,Female,65,2025-01-23,2025-01-28,5,Diabetes,Endocrinology,Dr. Ahmed,115490,Discharged
+P1059,Hamza,Female,75,2025-02-12,2025-02-20,8,Asthma,Pulmonology,Dr. Fatima,10752,Admitted
+P1060,Bilal,Male,34,2025-09-27,2025-09-29,2,Appendicitis,Surgery,Dr. Fatima,132238,Referred
+P1061,Bilal,Female,19,2025-12-26,2025-12-27,1,Migraine,Neurology,Dr. Ali,74464,Admitted
+P1062,Fatima,Female,52,2025-12-13,2025-12-17,4,Pneumonia,Pulmonology,Dr. Ahmed,48111,Discharged
+P1063,Maryam,Female,39,2025-03-31,2025-04-15,15,Appendicitis,Surgery,Dr. Khan,38689,Admitted
+P1064,Zainab,Male,24,2025-12-23,2026-01-04,12,Gastritis,Gastroenterology,Dr. Ahmed,144230,Admitted
+P1065,Ahmed,Female,53,2025-12-22,2026-01-01,10,Diabetes,Endocrinology,Dr. Fatima,145225,Discharged
+P1066,Ayesha,Male,46,2025-06-23,2025-07-03,10,Hypertension,Cardiology,Dr. Hussain,94111,Referred
+P1067,Zainab,Male,72,2025-10-26,2025-10-29,3,Gastritis,Gastroenterology,Dr. Malik,119434,Admitted
+P1068,Maryam,Male,51,2025-01-08,2025-01-17,9,Gastritis,Gastroenterology,Dr. Hussain,11828,Discharged
+P1069,Kashif,Male,4,2025-03-04,2025-03-18,14,Gastritis,Gastroenterology,Dr. Khan,29388,Admitted
+P1070,Kashif,Male,35,2025-01-17,2025-01-29,12,Hypertension,Cardiology,Dr. Khan,58737,Discharged
+P1071,Fatima,Male,8,2025-10-26,2025-11-03,8,Gastritis,Gastroenterology,Dr. Ahmed,52744,Discharged
+P1072,Zainab,Male,23,2025-11-17,2025-11-21,4,Hypertension,Cardiology,Dr. Hussain,50992,Admitted
+P1073,Usman,Male,36,2025-11-09,2025-11-21,12,Migraine,Neurology,Dr. Hussain,6850,Discharged
+P1074,Ali,Male,49,2025-11-11,2025-11-12,1,Gastritis,Gastroenterology,Dr. Ahmed,99366,Discharged
+P1075,Usman,Female,82,2025-10-14,2025-10-17,3,Gastritis,Gastroenterology,Dr. Ali,60897,Discharged
+P1076,Imran,Male,28,2025-09-21,2025-09-23,2,Appendicitis,Surgery,Dr. Ali,103614,Admitted
+P1077,Omar,Female,57,2025-01-14,2025-01-25,11,Migraine,Neurology,Dr. Malik,54667,Admitted
+P1078,Ali,Female,48,2025-08-21,2025-09-05,15,Appendicitis,Surgery,Dr. Ali,129248,Discharged
+P1079,Omar,Female,7,2025-03-23,2025-04-03,11,Hypertension,Cardiology,Dr. Ali,42574,Discharged
+P1080,Ayesha,Female,60,2025-01-31,2025-02-15,15,Diabetes,Endocrinology,Dr. Hussain,131830,Admitted
+P1081,Imran,Female,18,2025-03-28,2025-04-02,5,Fracture,Orthopedics,Dr. Khan,80486,Discharged
+P1082,Sara,Male,35,2025-05-22,2025-06-01,10,Fracture,Orthopedics,Dr. Ahmed,95875,Admitted
+P1083,Hina,Female,11,2025-09-13,2025-09-23,10,Asthma,Pulmonology,Dr. Hussain,21382,Discharged
+P1084,Laiba,Male,15,2025-07-01,2025-07-14,13,Pneumonia,Pulmonology,Dr. Hussain,88203,Discharged
+P1085,Noor,Female,46,2025-10-04,2025-10-19,15,Hypertension,Cardiology,Dr. Khan,123778,Admitted
+P1086,Ahmed,Male,54,2025-10-29,2025-11-05,7,Kidney Stone,Urology,Dr. Fatima,131134,Discharged
+P1087,Hassan,Female,5,2025-06-27,2025-07-10,13,Diabetes,Endocrinology,Dr. Ali,8295,Referred
+P1088,Noor,Female,9,2025-11-22,2025-12-03,11,Appendicitis,Surgery,Dr. Fatima,139286,Discharged
+P1089,Saad,Male,73,2025-06-23,2025-07-04,11,Pneumonia,Pulmonology,Dr. Hussain,111182,Discharged
+P1090,Maryam,Male,63,2025-10-08,2025-10-22,14,Kidney Stone,Urology,Dr. Ahmed,116421,Admitted
+P1091,Imran,Male,52,2025-08-07,2025-08-18,11,Appendicitis,Surgery,Dr. Ali,19062,Admitted
+P1092,Laiba,Male,7,2025-05-19,2025-06-03,15,Hypertension,Cardiology,Dr. Malik,65694,Referred
+P1093,Imran,Female,76,2025-02-19,2025-03-03,12,Asthma,Pulmonology,Dr. Malik,129531,Referred
+P1094,Hamza,Female,76,2025-12-10,2025-12-24,14,Diabetes,Endocrinology,Dr. Ahmed,103257,Admitted
+P1095,Ahmed,Male,65,2025-09-15,2025-09-20,5,Fracture,Orthopedics,Dr. Ali,55598,Referred
+P1096,Fatima,Female,38,2025-01-19,2025-01-22,3,Gastritis,Gastroenterology,Dr. Khan,110983,Referred
+P1097,Maryam,Female,27,2025-10-26,2025-11-07,12,Migraine,Neurology,Dr. Khan,87221,Referred
+P1098,Kashif,Female,62,2025-04-04,2025-04-19,15,Diabetes,Endocrinology,Dr. Ali,25094,Referred
+P1099,Noor,Male,8,2025-11-04,2025-11-10,6,COVID-19,Infectious Diseases,Dr. Khan,88452,Referred
+P1100,Ahmed,Female,11,2025-03-18,2025-03-20,2,Asthma,Pulmonology,Dr. Ali,127192,Referred
+P1101,Zainab,Female,25,2025-03-19,2025-03-28,9,Appendicitis,Surgery,Dr. Fatima,92429,Admitted
+P1102,Maham,Female,32,2025-02-09,2025-02-15,6,Diabetes,Endocrinology,Dr. Malik,143951,Discharged
+P1103,Ahmed,Male,26,2025-05-01,2025-05-03,2,Kidney Stone,Urology,Dr. Fatima,110164,Referred
+P1104,Usman,Male,83,2025-05-22,2025-06-06,15,Kidney Stone,Urology,Dr. Ali,40470,Discharged
+P1105,Saad,Male,72,2025-12-31,2026-01-14,14,Appendicitis,Surgery,Dr. Hussain,48345,Referred
+P1106,Sara,Female,15,2025-09-11,2025-09-12,1,Gastritis,Gastroenterology,Dr. Ali,144941,Referred
+P1107,Omar,Male,34,2025-12-30,2026-01-09,10,Gastritis,Gastroenterology,Dr. Fatima,101346,Discharged
+P1108,Maham,Female,38,2025-08-20,2025-09-02,13,Pneumonia,Pulmonology,Dr. Malik,31925,Referred
+P1109,Saad,Male,37,2025-07-23,2025-07-26,3,Hypertension,Cardiology,Dr. Khan,92192,Referred
+P1110,Hassan,Female,51,2025-02-18,2025-03-05,15,Diabetes,Endocrinology,Dr. Fatima,139477,Referred
+P1111,Noor,Male,51,2025-11-08,2025-11-12,4,Migraine,Neurology,Dr. Ahmed,94231,Discharged
+P1112,Kashif,Male,14,2025-07-30,2025-08-07,8,Appendicitis,Surgery,Dr. Ahmed,69355,Referred
+P1113,Noor,Female,17,2025-06-14,2025-06-26,12,Hypertension,Cardiology,Dr. Malik,13969,Referred
+P1114,Laiba,Female,14,2025-03-03,2025-03-10,7,Asthma,Pulmonology,Dr. Hussain,8760,Admitted
+P1115,Omar,Female,39,2025-05-13,2025-05-22,9,Asthma,Pulmonology,Dr. Ahmed,133661,Admitted
+P1116,Hamza,Female,29,2025-10-07,2025-10-10,3,Appendicitis,Surgery,Dr. Ali,63112,Referred
+P1117,Fatima,Male,75,2025-01-03,2025-01-17,14,Pneumonia,Pulmonology,Dr. Khan,70602,Admitted
+P1118,Maham,Male,21,2025-12-24,2026-01-04,11,Asthma,Pulmonology,Dr. Ahmed,79502,Discharged
+P1119,Noor,Male,55,2025-06-20,2025-07-01,11,Appendicitis,Surgery,Dr. Malik,144645,Referred
+P1120,Fatima,Female,31,2025-09-08,2025-09-19,11,Migraine,Neurology,Dr. Fatima,146719,Referred
+P1121,Bilal,Female,64,2025-10-15,2025-10-24,9,Gastritis,Gastroenterology,Dr. Ahmed,112455,Admitted
+P1122,Maryam,Female,70,2025-10-07,2025-10-09,2,Migraine,Neurology,Dr. Fatima,132714,Admitted
+P1123,Imran,Male,27,2025-02-01,2025-02-03,2,Diabetes,Endocrinology,Dr. Ahmed,120795,Referred
+P1124,Fatima,Female,14,2025-01-25,2025-02-08,14,Kidney Stone,Urology,Dr. Fatima,83998,Discharged
+P1125,Ali,Male,34,2025-02-07,2025-02-17,10,Kidney Stone,Urology,Dr. Ali,99723,Discharged
+P1126,Zainab,Male,68,2025-12-15,2025-12-23,8,Asthma,Pulmonology,Dr. Malik,67791,Admitted
+P1127,Hina,Female,24,2025-09-06,2025-09-17,11,Migraine,Neurology,Dr. Hussain,62776,Admitted
+P1128,Iqra,Male,83,2025-08-19,2025-08-21,2,Asthma,Pulmonology,Dr. Hussain,116775,Admitted
+P1129,Omar,Male,17,2025-12-20,2026-01-03,14,Appendicitis,Surgery,Dr. Fatima,37347,Discharged
+P1130,Maham,Male,52,2025-01-03,2025-01-18,15,COVID-19,Infectious Diseases,Dr. Hussain,9351,Referred
+P1131,Bilal,Male,67,2025-09-27,2025-10-12,15,Asthma,Pulmonology,Dr. Hussain,39394,Admitted
+P1132,Fatima,Male,68,2025-06-08,2025-06-20,12,Appendicitis,Surgery,Dr. Fatima,88486,Referred
+P1133,Hassan,Female,57,2025-09-28,2025-10-04,6,Pneumonia,Pulmonology,Dr. Ahmed,123243,Admitted
+P1134,Iqra,Female,3,2025-09-24,2025-10-07,13,Gastritis,Gastroenterology,Dr. Fatima,107954,Admitted
+P1135,Ahmed,Male,60,2025-03-23,2025-03-28,5,Fracture,Orthopedics,Dr. Malik,108769,Discharged
+P1136,Ali,Male,1,2025-05-19,2025-06-03,15,Fracture,Orthopedics,Dr. Malik,14393,Admitted
+P1137,Bilal,Male,89,2025-04-01,2025-04-07,6,Diabetes,Endocrinology,Dr. Hussain,105392,Admitted
+P1138,Maham,Female,34,2025-10-11,2025-10-24,13,Kidney Stone,Urology,Dr. Ali,106750,Referred
+P1139,Iqra,Female,24,2025-04-18,2025-04-19,1,Diabetes,Endocrinology,Dr. Ahmed,51871,Discharged
+P1140,Hassan,Male,49,2025-01-06,2025-01-10,4,Diabetes,Endocrinology,Dr. Malik,114097,Admitted
+P1141,Noor,Male,44,2025-12-13,2025-12-26,13,Asthma,Pulmonology,Dr. Ahmed,18102,Admitted
+P1142,Zainab,Male,52,2025-07-08,2025-07-15,7,Diabetes,Endocrinology,Dr. Ahmed,79554,Discharged
+P1143,Hina,Female,42,2025-01-02,2025-01-17,15,Kidney Stone,Urology,Dr. Fatima,126249,Admitted
+P1144,Ali,Male,1,2025-05-26,2025-06-07,12,Appendicitis,Surgery,Dr. Ahmed,95890,Referred
+P1145,Maryam,Male,83,2025-04-28,2025-05-03,5,Asthma,Pulmonology,Dr. Ahmed,36873,Admitted
+P1146,Iqra,Male,46,2025-03-21,2025-03-31,10,COVID-19,Infectious Diseases,Dr. Fatima,106001,Referred
+P1147,Maham,Female,16,2025-11-09,2025-11-21,12,Appendicitis,Surgery,Dr. Ali,89396,Discharged
+P1148,Laiba,Male,34,2025-12-01,2025-12-05,4,Pneumonia,Pulmonology,Dr. Khan,28219,Referred
+P1149,Kashif,Female,82,2025-04-06,2025-04-20,14,Hypertension,Cardiology,Dr. Malik,50228,Admitted
+P1150,Bilal,Female,6,2025-02-04,2025-02-06,2,Asthma,Pulmonology,Dr. Malik,11380,Discharged
+P1151,Hassan,Female,5,2025-03-25,2025-03-30,5,Kidney Stone,Urology,Dr. Khan,41333,Discharged
+P1152,Maham,Female,88,2025-01-29,2025-02-06,8,Gastritis,Gastroenterology,Dr. Ahmed,107995,Referred
+P1153,Ayesha,Female,71,2025-01-11,2025-01-20,9,Diabetes,Endocrinology,Dr. Hussain,14219,Admitted
+P1154,Kashif,Female,25,2025-01-16,2025-01-17,1,Migraine,Neurology,Dr. Khan,130666,Referred
+P1155,Laiba,Female,83,2025-06-13,2025-06-28,15,COVID-19,Infectious Diseases,Dr. Fatima,22442,Referred
+P1156,Bilal,Female,22,2025-06-11,2025-06-15,4,Kidney Stone,Urology,Dr. Ahmed,136626,Admitted
+P1157,Noor,Male,39,2025-08-05,2025-08-19,14,Migraine,Neurology,Dr. Fatima,106603,Discharged
+P1158,Saad,Male,7,2025-03-31,2025-04-12,12,Asthma,Pulmonology,Dr. Ali,21394,Discharged
+P1159,Laiba,Female,10,2025-08-03,2025-08-16,13,Fracture,Orthopedics,Dr. Ahmed,50824,Discharged
+P1160,Usman,Female,43,2025-12-22,2026-01-06,15,Migraine,Neurology,Dr. Khan,147472,Discharged
+P1161,Fatima,Female,5,2025-09-06,2025-09-12,6,Pneumonia,Pulmonology,Dr. Khan,28901,Referred
+P1162,Omar,Female,44,2025-08-07,2025-08-11,4,Appendicitis,Surgery,Dr. Khan,102351,Admitted
+P1163,Iqra,Male,19,2025-02-25,2025-02-28,3,Hypertension,Cardiology,Dr. Malik,141783,Discharged
+P1164,Imran,Female,14,2025-10-23,2025-11-04,12,Hypertension,Cardiology,Dr. Ali,79601,Discharged
+P1165,Ahmed,Male,46,2025-02-23,2025-03-07,12,Appendicitis,Surgery,Dr. Khan,38816,Discharged
+P1166,Iqra,Female,61,2025-10-16,2025-10-18,2,Kidney Stone,Urology,Dr. Fatima,141071,Admitted
+P1167,Ali,Female,30,2025-08-02,2025-08-15,13,Kidney Stone,Urology,Dr. Ali,108701,Admitted
+P1168,Noor,Female,65,2025-07-16,2025-07-20,4,Appendicitis,Surgery,Dr. Hussain,84027,Referred
+P1169,Ayesha,Male,12,2025-09-15,2025-09-28,13,COVID-19,Infectious Diseases,Dr. Hussain,67705,Admitted
+P1170,Hamza,Male,45,2025-01-16,2025-01-18,2,Pneumonia,Pulmonology,Dr. Fatima,80093,Discharged
+P1171,Maryam,Male,63,2025-05-11,2025-05-21,10,Asthma,Pulmonology,Dr. Malik,115773,Referred
+P1172,Iqra,Male,42,2025-11-18,2025-11-28,10,Pneumonia,Pulmonology,Dr. Hussain,38176,Discharged
+P1173,Ali,Male,65,2025-11-10,2025-11-20,10,Hypertension,Cardiology,Dr. Ali,135267,Admitted
+P1174,Kashif,Male,63,2025-12-09,2025-12-14,5,Asthma,Pulmonology,Dr. Hussain,30011,Discharged
+P1175,Ali,Female,34,2025-10-17,2025-10-24,7,Appendicitis,Surgery,Dr. Ahmed,106220,Discharged
+P1176,Sara,Male,10,2025-08-08,2025-08-09,1,Migraine,Neurology,Dr. Hussain,94125,Admitted
+P1177,Hassan,Male,6,2025-11-18,2025-11-23,5,Pneumonia,Pulmonology,Dr. Fatima,120813,Admitted
+P1178,Bilal,Male,74,2025-07-14,2025-07-26,12,Diabetes,Endocrinology,Dr. Malik,125879,Referred
+P1179,Usman,Male,63,2025-02-21,2025-03-01,8,Migraine,Neurology,Dr. Hussain,21852,Discharged
+P1180,Ayesha,Female,61,2025-04-11,2025-04-21,10,Asthma,Pulmonology,Dr. Khan,19843,Discharged
+P1181,Iqra,Female,45,2025-09-15,2025-09-18,3,Fracture,Orthopedics,Dr. Hussain,63944,Referred
+P1182,Iqra,Male,56,2025-02-13,2025-02-22,9,Appendicitis,Surgery,Dr. Khan,82300,Discharged
+P1183,Zainab,Female,8,2025-04-14,2025-04-24,10,Fracture,Orthopedics,Dr. Fatima,59037,Discharged
+P1184,Kashif,Female,70,2025-05-31,2025-06-15,15,Kidney Stone,Urology,Dr. Malik,61602,Discharged
+P1185,Noor,Female,20,2025-10-09,2025-10-10,1,Pneumonia,Pulmonology,Dr. Ahmed,22739,Discharged
+P1186,Fatima,Male,59,2025-01-24,2025-02-03,10,Kidney Stone,Urology,Dr. Fatima,85756,Referred
+P1187,Bilal,Male,77,2025-10-28,2025-11-10,13,Hypertension,Cardiology,Dr. Khan,10559,Discharged
+P1188,Iqra,Female,68,2025-11-18,2025-11-22,4,Kidney Stone,Urology,Dr. Ali,51384,Admitted
+P1189,Bilal,Male,20,2025-07-04,2025-07-19,15,Hypertension,Cardiology,Dr. Ahmed,95413,Discharged
+P1190,Bilal,Female,57,2025-08-02,2025-08-15,13,Diabetes,Endocrinology,Dr. Hussain,54509,Discharged
+P1191,Kashif,Female,47,2025-01-02,2025-01-10,8,Asthma,Pulmonology,Dr. Fatima,61894,Referred
+P1192,Imran,Female,62,2025-04-08,2025-04-15,7,COVID-19,Infectious Diseases,Dr. Fatima,133808,Discharged
+P1193,Imran,Male,37,2025-04-19,2025-05-04,15,Kidney Stone,Urology,Dr. Khan,46347,Discharged
+P1194,Ahmed,Male,86,2025-10-25,2025-11-07,13,Gastritis,Gastroenterology,Dr. Malik,6175,Referred
+P1195,Maham,Male,50,2025-05-06,2025-05-19,13,Fracture,Orthopedics,Dr. Malik,31791,Discharged
+P1196,Hina,Male,14,2025-12-29,2026-01-04,6,Gastritis,Gastroenterology,Dr. Ali,96848,Referred
+P1197,Sara,Female,29,2025-09-19,2025-09-25,6,Fracture,Orthopedics,Dr. Hussain,90495,Discharged
+P1198,Saad,Male,56,2025-03-05,2025-03-11,6,Gastritis,Gastroenterology,Dr. Khan,84058,Discharged
+P1199,Kashif,Male,23,2025-04-27,2025-04-29,2,Kidney Stone,Urology,Dr. Ahmed,108970,Referred
+P1200,Fatima,Male,6,2025-08-18,2025-08-22,4,Fracture,Orthopedics,Dr. Ahmed,131524,Referred
